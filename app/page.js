@@ -44,7 +44,7 @@ export default function Home() {
 
   return (
     <main>
-      <div className="topbar">Welcome to your nearby store · Fresh finds, fair prices and keep shopping!</div>
+      <div className="topbar">Welcome to your nearby store · Fresh finds and fair prices!</div>
       <header className="header">
         <a className="brand" href="#"><span className="brand-icon">🛒</span><span>Dinkar <b>General Store</b><small>EVERYDAY NEEDS, MADE EASY</small></span></a>
         <nav><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
